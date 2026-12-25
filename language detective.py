@@ -2,6 +2,7 @@ import math
 import sys
 import unicodedata
 from collections import Counter
+
 from samples import SAMPLES
 THRESHOLD = 0.15
 if hasattr(sys.stdout, "reconfigure"):
